@@ -14,28 +14,17 @@
 
 </div>
 
-### 🎮 Featured Project: The Portfolio Game
-
-<div align="center">
-
-> *"Step into my interactive 2D RPG portfolio game — explore projects, hidden secrets, and interactive areas right in your browser!"*
-
-<br/>
-
-[![Play Online](https://img.shields.io/badge/▶_Play_Online-Click_Here-00C853?style=for-the-badge)](https://yashshingan.github.io/portfolio-game/)
-
-</div>
-
----
 
 ### 💫 About Me
 
 - 🔭 **Building & Tinkering:** Currently working on my own personal projects and diving into the world of **Rust** and **AI systems**.
-- 🌱 **Leveling Up:** Deepening my knowledge in **C++**, **Python**, **Java**, and trying to master **Data Structures & Algorithms (DSA)**.
+- 🌱 **Leveling Up:** Deepening my knowledge in **C++**, **Python** and trying to master **Data Structures & Algorithms (DSA)**.
 - 💡 **Passions & Hobbies:** Passionate about learning new technologies, discovering how things work under the hood and exploring anything interesting!
 - 🤝 **Collaboration:** Looking to collaborate on **open-source projects** and initiatives that create a **meaningful impact**.
 - 💬 **Ask me about:** Tech, what I like/dislike, what I'm exploring next or bounce project ideas with me!
 - ⚡ **Fun Fact:** I'm currently trying to build my own personalized **AI harness**!
+  
+[![Play My Game](https://img.shields.io/badge/▶_Play_Online-Click_Here-00C853?style=for-the-badge)](https://yashshingan.github.io/portfolio-game/)
 
 ---
 
